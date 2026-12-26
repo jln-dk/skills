@@ -15,7 +15,7 @@ npx skills add jln-dk/skills
 
 | Skill | What Claude does with it | By |
 |---|---|---|
-| [**simple-ui**](skills/simple-ui/SKILL.md) | Removes what the user does not need, and makes the rest predictable | Me |
+| [**simple-ui**](skills/simple-ui/SKILL.md) | Removes what the user does not need, keeps what explains the screen, and makes the rest predictable | Me |
 | [**better-ui**](skills/better-ui/SKILL.md) | Gets radius, shadows, image outlines and icons right, with exact values | [Jakub Krehel](https://github.com/jakubkrehel/skills) |
 | [**emil-design-eng**](skills/emil-design-eng/SKILL.md) | Makes motion, press and hover states feel good | [Emil Kowalski](https://github.com/emilkowalski/skills) |
 | [**tdd**](skills/tdd/SKILL.md) | Writes one failing test, makes it pass, repeats | [Matt Pocock](https://github.com/mattpocock/skills) |
@@ -26,11 +26,11 @@ another. If you want only one of the copied skills, get it from its author.
 ## The ten rules of simple-ui
 
 1. **No colored left borders.** They look like meaning, but have none.
-2. **Delete extra text.** If the label says it, the helper text should not.
+2. **Delete text that repeats, keep text that explains.** If the label says it, the helper text should not.
 3. **Never nest modals.** Do the extra step inside the first one.
 4. **Write plain copy.** "Backups", not "Sleep well tonight".
-5. **Critique it, then delete more.** Do one last pass that only removes things.
-6. **Badges are for exceptions.** When every row has one, none stands out.
+5. **Critique it, delete more, then check what you lost.** Put back what the user now has to guess.
+6. **Badges are for exceptions, states are not.** A calm check says "Working". Only "Down" shouts.
 7. **No layout shift.** Nothing moves after it is shown, least of all a button.
 8. **Make the full row clickable.** With a real link, not a `div` with `onClick`.
 9. **Study real apps.** Users already know how a checkout works.
