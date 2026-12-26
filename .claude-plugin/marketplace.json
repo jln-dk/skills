@@ -1,0 +1,12 @@
+{
+  "name": "jln-dk",
+  "description": "Claude Code skills for simpler, better-feeling software.",
+  "owner": { "name": "Jesper Lund" },
+  "plugins": [
+    {
+      "name": "jln-skills",
+      "source": "./",
+      "description": "Simpler screens, visual polish, motion and test-driven development."
+    }
+  ]
+}
