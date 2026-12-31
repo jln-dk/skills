@@ -1,6 +1,6 @@
 ---
 name: emil-design-eng
-description: "Emil Kowalski's design engineering for UI components: animation and motion (easing, duration, springs, enter and exit, gestures, performance, reduced motion), press and hover states, popovers, tooltips, and component feel. Use when building or reviewing animations, transitions or a component's interactions, or when something feels janky or slow. For radius, shadows and icons, use better-ui. For what to remove and how screens behave, use simple-ui."
+description: "Emil Kowalski's design engineering for UI components: animation and motion (easing, duration, springs, enter and exit, gestures, performance, reduced motion), press and hover states, popovers, tooltips, and component feel. Use when building or reviewing animations, transitions or a component's interactions, or when something feels janky or slow. For radius, shadows and icons, use better-ui. For what to remove and how screens behave, use simple-ui. For slow loading, saving or navigation, use instant-ui."
 ---
 
 # Design Engineering

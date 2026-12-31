@@ -1,6 +1,6 @@
 ---
 name: simple-ui
-description: Ten rules for clear, uncluttered product UI - what to remove, what to keep, how to write copy, and how lists, dialogs, badges and loading states should behave. Use when building or reviewing app screens such as lists, forms, dashboards, settings, dialogs and checkouts, or when a UI feels cluttered, generic or AI-generated. For radius, shadows and icons, use better-ui. For animation and component feel, use emil-design-eng.
+description: Ten rules for clear, uncluttered product UI - what to remove, what to keep, how to write copy, and how lists, dialogs, badges and loading states should behave. Use when building or reviewing app screens such as lists, forms, dashboards, settings, dialogs and checkouts, or when a UI feels cluttered, generic or AI-generated. For radius, shadows and icons, use better-ui. For animation and component feel, use emil-design-eng. For making an app feel faster, use instant-ui.
 ---
 
 # Simple UI

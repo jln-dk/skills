@@ -1,6 +1,6 @@
 {
   "name": "jln-skills",
-  "description": "Simpler screens, visual polish, motion and test-driven development.",
+  "description": "Simpler and faster-feeling screens, visual polish, motion and test-driven development.",
   "author": { "name": "Jesper Lund" },
   "repository": "https://github.com/jln-dk/skills",
   "license": "MIT"
