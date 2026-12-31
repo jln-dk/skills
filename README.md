@@ -16,6 +16,7 @@ npx skills add jln-dk/skills
 | Skill | What Claude does with it | By |
 |---|---|---|
 | [**simple-ui**](skills/simple-ui/SKILL.md) | Removes what the user does not need, keeps what explains the screen, and makes the rest predictable | Me |
+| [**instant-ui**](skills/instant-ui/SKILL.md) | Makes loading, saving, searching and navigating feel instant, and says when a trick is the wrong fix | Me, after [Vox](https://x.com/Voxyz_ai/status/2138356949754286327) |
 | [**better-ui**](skills/better-ui/SKILL.md) | Gets radius, shadows, image outlines and icons right, with exact values | [Jakub Krehel](https://github.com/jakubkrehel/skills) |
 | [**emil-design-eng**](skills/emil-design-eng/SKILL.md) | Makes motion, press and hover states feel good | [Emil Kowalski](https://github.com/emilkowalski/skills) |
 | [**tdd**](skills/tdd/SKILL.md) | Writes one failing test, makes it pass, repeats | [Matt Pocock](https://github.com/mattpocock/skills) |
@@ -46,6 +47,7 @@ Claude picks the right skill from what you ask. You can also name one:
 
 ```text
 /simple-ui review the settings page
+/instant-ui find what feels slow in the checkout
 /better-ui polish this card
 /emil-design-eng why does this dropdown feel slow?
 /tdd add a discount code to the checkout
